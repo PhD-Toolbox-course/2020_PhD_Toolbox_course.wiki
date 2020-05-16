@@ -4,6 +4,11 @@
 * [Software carpentry](https://github.com/swcarpentry/)
 * [Data carpentry](https://github.com/datacarpentry)
 
+***
+## Books:
+* [R bookdown](https://bookdown.org/) - collaborative book website
+* [Tidyverse Cookbook](https://bookdown.org/Tazinho/Tidyverse-Cookbook/)
+* [Modern R](https://b-rodrigues.github.io/modern_R/)
 
 ***
 ## Papers:
@@ -19,7 +24,6 @@
 * [ggplot2](http://ggplot2.org/)
 * [ggplot2 gallery and examples](http://www.r-graph-gallery.com/portfolio/ggplot2-package/)
 * [Top 50 ggplot2 Visualizations](http://r-statistics.co/Top50-Ggplot2-Visualizations-MasterList-R-Code.html)
-* [R bookdown](https://bookdown.org/) - collaborative book website
 * [R-bloggers](https://www.r-bloggers.com)
 * [Open science website](http://ropensci.org/)
 * [Open-source guideline](https://opensource.guide)
